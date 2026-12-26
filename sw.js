@@ -1,0 +1,5 @@
+const C='pbhp-v28',F=['./','./index.html','./manifest.json','./icon-192.png','./icon-512.png','./icon-maskable-512.png'];
+self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(F.map(u=>new Request(u,{cache:'reload'})))));self.skipWaiting()});
+/* versi baru: hapus simpanan lama, lalu muat ulang aplikasi yang sedang terbuka */
+self.addEventListener('activate',e=>e.waitUntil((async()=>{const k=(await caches.keys()).filter(x=>x.startsWith('pbhp-')&&x!==C);await Promise.all(k.map(x=>caches.delete(x)));await self.clients.claim();if(k.length)for(const c of await self.clients.matchAll({type:'window'}))c.navigate(c.url).catch(()=>{})})()));
+self.addEventListener('fetch',e=>{const q=e.request;if(q.method!=='GET'||new URL(q.url).search.startsWith('?p='))return;e.respondWith(fetch(q.mode==='navigate'?q.url:q,{cache:'no-cache'}).then(r=>{if(r.ok&&q.url.startsWith(self.location.origin)){const k=r.clone();caches.open(C).then(c=>c.put(q,k))}return r}).catch(()=>caches.match(q,{ignoreSearch:true}).then(r=>r||caches.match('./index.html'))))});

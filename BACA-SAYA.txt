@@ -1,0 +1,32 @@
+PORTAL BAJA & ESTIMATOR UNTUK ANDROID
+
+MENGUNCI DENGAN KATA SANDI (PILIHAN)
+Buka Kunci-Portal-Baja.html di komputer, pilih ZIP ini, lalu unggah hasil ZIP terkunci ke GitHub.
+
+MEMPERBARUI APK YANG SUDAH TERPASANG
+1. Ekstrak ZIP ini, unggah semua file ke repositori GitHub yang sama, timpa file lama.
+2. Tunggu 1-2 menit, tutup aplikasi di HP, lalu buka lagi dengan internet menyala.
+   Tidak perlu membuat atau memasang APK baru.
+
+MEMBUAT APK PERTAMA KALI
+1. Ekstrak ZIP ini.
+2. Unggah semua file ke repositori GitHub BARU, misalnya portal-baja-lengkap, langsung di folder utama.
+   Jangan dicampur dengan repositori Portal Baja yang lama.
+3. Settings > Pages > branch main, folder / (root), Save.
+4. Buka alamat GitHub Pages di HP dan pastikan aplikasi tampil.
+5. Masukkan alamat itu ke pwabuilder.com, pilih Android, lalu unduh paketnya.
+   Package ID harus beda dari aplikasi lama, misalnya io.github.namaanda.bajalengkap
+6. Salin file .apk ke HP lalu pasang.
+
+CARA MEMAKAI DI LAYAR SENTUH
+- Cubit: perbesar dan perkecil. Geser satu jari: pindah gambar. Di 3D satu jari memutar, dua jari menggeser.
+- Ketuk batang atau angka biru untuk mengubahnya.
+- Alat Kolom, Balok, Pintu dan lainnya: pilih alatnya, lalu ketuk tempatnya. Pilih lagi alat Pilih kalau sudah selesai.
+- Tombol bawah (Navigator, Data, Kekuatan, dan lainnya) membuka panel. Tekan Tutup atau ketuk gambar untuk menutupnya.
+- Mulai gambar baru: menu File, Proyek baru. Gudang dengan dak kantor sudah ada pilihannya.
+- Rangka cladding (dinding spandek) adalah tambahan: menu Bangunan, Rangka cladding.
+- Tombol Simpan menyimpan proyek di HP. Tombol Buka menampilkan semua proyek.
+- Pindah proyek dari PC: di PC File > Simpan jadi file, kirim filenya ke HP, lalu Buka > Cari file.
+- HP diputar mendatar memberi gambar yang lebih lebar.
+
+Hasil hitungan adalah hitungan awal dan perlu diperiksa insinyur struktur.
